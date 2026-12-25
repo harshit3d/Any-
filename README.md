@@ -1,4 +1,3 @@
-
 ===== FILE: settings.gradle =====
 
 pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
